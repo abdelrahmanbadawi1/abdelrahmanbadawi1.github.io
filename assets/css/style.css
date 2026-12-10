@@ -147,7 +147,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin: 14px 0 0; font-size: clamp(1.05rem, 2vw, 1.3rem);
   color: var(--accent-2); font-weight: 500; letter-spacing: 0.01em;
 }
-.role span { color: rgba(125, 211, 252, 0.45); margin: 0 4px; }
+.role .sep { color: rgba(125, 211, 252, 0.45); margin: 0 4px; }
 .lede { margin: 22px 0 0; color: var(--muted); font-size: 1.06rem; max-width: 34em; }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
@@ -389,6 +389,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .panel-body { font-size: 12.2px; padding: 16px 16px 20px; }
   .contact-actions .btn { width: 100%; }
   .hero-actions .btn { flex: 1 1 auto; }
+  .role-line { display: block; }
+  .role .sep-lead { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
